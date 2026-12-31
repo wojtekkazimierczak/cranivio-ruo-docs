@@ -1,0 +1,73 @@
+{
+  "schema": "cranivio.ruo-export-example/1",
+  "dataset_status": "SYNTHETIC_DEMO_ONLY",
+  "regulatory_notice": "For research and educational use only (RUO/EDU). Not CE-marked for medical use. All values below are fictional placeholders.",
+  "record_id": "DEMO-SYNTH-001",
+  "modality": "2D_AND_3D_CBCT_ILLUSTRATIVE",
+  "scale_status": "ILLUSTRATIVE_PLACEHOLDER",
+  "measurements": [
+    {
+      "analysis": "Steiner (1953)",
+      "metric": "SNA",
+      "value": 82,
+      "unit": "deg",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Steiner (1953)",
+      "metric": "SNB",
+      "value": 79.5,
+      "unit": "deg",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Steiner (1953)",
+      "metric": "ANB",
+      "value": 2.5,
+      "unit": "deg",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Tweed (1954)",
+      "metric": "FMA",
+      "value": 25,
+      "unit": "deg",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Wits (1975)",
+      "metric": "AO-BO",
+      "value": 1,
+      "unit": "mm",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Baccetti CVM (2005)",
+      "metric": "CVM_stage",
+      "value": "CS3",
+      "unit": "category",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Angelieri MPS (2013)",
+      "metric": "MPS_stage",
+      "value": "C",
+      "unit": "category",
+      "status": "synthetic_example"
+    },
+    {
+      "analysis": "Airway 3D",
+      "metric": "Segment_volume",
+      "value": 14.2,
+      "unit": "cm3",
+      "status": "synthetic_example_explicit_boundaries"
+    },
+    {
+      "analysis": "Airway 3D",
+      "metric": "MCA",
+      "value": 165,
+      "unit": "mm2",
+      "status": "synthetic_example_explicit_boundaries"
+    }
+  ]
+}
