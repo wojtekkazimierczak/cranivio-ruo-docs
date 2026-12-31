@@ -1,0 +1,10 @@
+record_id,dataset_status,analysis,metric,value,unit,notes
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Steiner (1953),SNA,82.0,deg,Fictional RUO schema placeholder
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Steiner (1953),SNB,79.5,deg,Fictional RUO schema placeholder
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Steiner (1953),ANB,2.5,deg,Fictional RUO schema placeholder
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Tweed (1954),FMA,25.0,deg,Fictional RUO schema placeholder
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Wits (1975),AO-BO,1.0,mm,Fictional RUO schema placeholder
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Baccetti CVM (2005),CVM_stage,CS3,category,Requires full C2-C4 visibility
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Angelieri MPS (2013),MPS_stage,C,category,Axial palatal slice example
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Airway 3D,Segment_volume,14.2,cm3,Illustrative explicit boundaries
+DEMO-SYNTH-001,SYNTHETIC_DEMO_ONLY,Airway 3D,MCA,165.0,mm2,Illustrative explicit boundaries
