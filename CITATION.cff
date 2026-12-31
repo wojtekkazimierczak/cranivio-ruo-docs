@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you reference this RUO/EDU documentation or schema in academic work, please cite it using the metadata below."
+title: "Cranivio — Research and Educational Documentation for 2D & 3D CBCT Craniofacial Morphometry (RUO/EDU)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-31"
+doi: "10.5281/zenodo.25833355"
+url: "https://cranivio.ai/en/"
+license: MIT
+authors:
+  - family-names: Kazimierczak
+    given-names: Wojciech
+    orcid: "https://orcid.org/0000-0002-8372-0550"
+    affiliation: "Nicolaus Copernicus University, Collegium Medicum, Bydgoszcz, Poland; Cranivio"
+  - family-names: Kazimierczak
+    given-names: Natalia
+    orcid: "https://orcid.org/0000-0002-1850-3525"
+    affiliation: "Cranivio"
+keywords:
+  - cephalometry
+  - CBCT
+  - craniofacial morphometry
+  - cervical vertebral maturation
+  - midpalatal suture
+  - research use only
+  - RUO
+  - education
+abstract: "Public RUO/EDU research documentation, classical literature bibliography, and fictional synthetic JSON/CSV export schema examples for the Cranivio 2D and 3D CBCT morphometry platform. Contains no source code, proprietary technical details, or clinical claims."
